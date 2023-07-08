@@ -19,3 +19,5 @@ Feel free to contact us:
 1) **Open** - with this command you can open project from existing data file
 2) **Save** - with this command you can save project to data file. If you have not saved it before, you will be asked what file it should be saved to. In case if you have saved it before, project will be saved in its current file
 3) **Settings** - with this command you can set up localization (at the moment there are only three languages - ENG, RUS, UKR)
+
+## Tabs overview
