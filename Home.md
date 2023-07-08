@@ -10,6 +10,7 @@ Feel free to contact us:
 
 ## Introduction
 **Storyline Editor** is a very simple and lightweight app for narrative designers to develop video game story in terms of locations, characters, items (inventory - for characters to have), actors (not inventory - houses, monuments, etc in locations), quests, dialogs and replicas.
+
 ![Screenshot01](https://github.com/klauth86/StorylineEditor/assets/19683396/ca40dad9-815c-4a97-bee9-52d2f008582c)
 
 ## Settings
