@@ -32,6 +32,12 @@ Basic commands for all tabs are same:
 4) **Cut** - used in pair with **Paste** command, with this command you can cut selected item for pasting it somewhere else
 5) **Paste** - used in pair with **Cut** command, with this command you can paste previously cut item in destination place
 
+Basic commands for Rich Text:
+
+![Screenshot02_RichText](https://github.com/klauth86/StorylineEditor/assets/19683396/cd3628f4-3d17-4332-8ce2-6ed9eafe6f87)
+
+Bold, Italic and Underlined styles are only declarative in Storyline Editor app itself, but after importing to Unreal Engine they are represented as Rich Text Box Styles and can be used to customize different parts of paragraphs to give more attention to some parts, or just highlight character names, emotional intense, etc...
+
 Some common things:
 
 - Items are sorted with alphabetical order, firstly goes all folders, then all elements
@@ -49,4 +55,3 @@ Overview:
 - **Journal** - in this tab you can create quests for your story. Quests are represented as graphs with nodes. They can be used when working with Dialogs, Replicas via Game events and Predicates to build story logic flow...
 - **Dialogs** - in this tab you can create dialogs for your story. Dialogs are represented as graphs with nodes. They can be used when working with other Dialogs, Replicas via Game events and Predicates to build story logic flow...
 - **Replicas** - in this tab you can create replicas for your story. Replicas are represented as graphs with nodes. They can be used when working with Dialogs, other Replicas via Game events and Predicates to build story logic flow...
-
