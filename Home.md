@@ -36,9 +36,9 @@ Some common things:
 
 - Items are sorted with alphabetical order, firstly goes all folders, then all elements
 
-- You can jump in folder item by Mouse Left Button double click and jump out to any upper hierarchy level with click on Path line ![Screenshot01_Path](https://github.com/klauth86/StorylineEditor/assets/19683396/f08f7a8f-dac2-401e-9765-606ad98145b1)
+- You can jump in folder item by **Mouse Left Button** double click and jump out to any upper hierarchy level with click on Path line ![Screenshot01_Path](https://github.com/klauth86/StorylineEditor/assets/19683396/f08f7a8f-dac2-401e-9765-606ad98145b1)
 
-- You can drag and drop items to visible folders by Mouse Left Button
+- You can drag and drop items to visible folders by **Mouse Left Button**
 
 Overview:
 
