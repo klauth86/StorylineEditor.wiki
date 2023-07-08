@@ -28,7 +28,18 @@ Basic commands for all tabs are same:
 
 1) **Create** - with this command you can create element item for this Tab. For example, if you are working in Characters tab - character item will be created, if you are working in Replicas tab - replica item will be created, etc...
 2) **Create folder** - with this command you can create folder item. This helps to keep all items in organised way (similar to most moder OS)...
-3) **Remove** - with this command you can remove selected item, whether it is element item or folder item. If it is folder item, it will be removed with all content under it (similar to most moder OS)...
+3) **Remove** - with this command you can remove selected item. If it is folder item, it will be removed with all content under it (similar to most moder OS)...
+4) **Cut** - used in pair with **Paste** command, with this command you can cut selected item for pasting it somewhere else
+5) **Paste** - used in pair with **Cut** command, with this command you can paste previously cut item in destination place
+
+Some common things:
+
+- Items are sorted with alphabetical order, folders go first
+
+- You can jump in folder item by Mouse Left Button double click and jump out to any upper hierarchy level with click on Path line
+![Screenshot01_Path](https://github.com/klauth86/StorylineEditor/assets/19683396/f08f7a8f-dac2-401e-9765-606ad98145b1)
+
+- You can drag and drop items from current level to visible folders
 
 As for tabs themselves:
 
