@@ -13,3 +13,8 @@ Feel free to contact us:
 ![Screenshot01](https://github.com/klauth86/StorylineEditor/assets/19683396/ca40dad9-815c-4a97-bee9-52d2f008582c)
 
 ## 2. Settings
+![Screenshot02_Settings](https://github.com/klauth86/StorylineEditor/assets/19683396/63daa5fd-d3f3-4d62-9a15-d65462838e5b)
+
+1) **Open** - with this command you can open project from existing data file
+2) **Save** - with this command you can save project to data file. If you have not saved it before, you will be asked what file it should be saved to. In case if you have saved it before, project will be saved in its current file
+3) **Settings** - with this command you can set up localization (at the moment there are only three languages - ENG, RUS, UKR)
