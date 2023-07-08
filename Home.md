@@ -4,7 +4,7 @@ Here you can find all basic information about functionality and go through all s
 2. Tabs
 
 Feel free to contact us:
-* Support via Discord - https://discord.gg/TjxHxkwzRb
+* Support via Discord - https://discord.gg/akPhcCHE
 * Donate to project - paypal.me/ArturKhairullin
 
 ## 1. Introduction
