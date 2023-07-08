@@ -40,7 +40,7 @@ Some common things:
 
 - You can drag and drop items to visible folders by Mouse Left Button
 
-Tabs overview:
+Overview:
 
 - Locations - in this tab you can create locations for your story. At the moment locations are not fully participating in story logic flow and should be considered more as metadata...
 - Characters - in this tab you can create characters for your story. Characters can be used when working with Dialogs, Replicas, Game events, Predicates to build story logic flow...
