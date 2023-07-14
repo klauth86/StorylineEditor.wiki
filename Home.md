@@ -74,7 +74,7 @@ Graphs:
 3) Add **Random** node command - this node simply choose one of its child nodes randomly (among available nodes due to their predicates)
 4) Add **Transit** node command - this node mainly for maintaining complex connections and that is its main purpose
 5) Add **Entry** node command - this node is teleporting flow to another connected nodes block of current Graph or to another Graph nodes via linked **Exit** node
-6) Add **Exit** node command - this node receives flow after teleporting from *Entry** node
+6) Add **Exit** node command - this node receives flow after teleporting from **Entry** node
 7) Add **Delay** node command - this node simply wait for some delay and that is its main purpose
 8) **Next root node** command - just scroll to next root node, that can help navigating on canvas
 9) **Prev root node** command - just scroll to prev root node, that can help navigating on canvas
