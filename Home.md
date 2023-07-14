@@ -2,7 +2,8 @@
 Here you can find all basic information about functionality and go through all steps to use it for your own project:
 - Introduction
 - Settings
-- Overview
+- Tabs overview
+- Canvas overview
 
 Feel free to contact us:
 * Support via Discord - https://discord.gg/akPhcCHE
@@ -20,7 +21,7 @@ Feel free to contact us:
 2) **Save** - with this command you can save project to data file. If you have not saved it before, you will be asked what file it should be saved to. In case if you have saved it before, project will be saved in its current file
 3) **Settings** - with this command you can set up localization (at the moment there are only three languages - ENG, RUS, UKR)
 
-## Overview
+## Tabs overview
 
 Basic commands for all tabs are same:
 
@@ -46,7 +47,7 @@ Some common things:
 
 - You can drag and drop items to visible folders by **Mouse Left Button**
 
-Overview:
+Tabs:
 
 - **Locations** - in this tab you can create locations for your story. At the moment locations are not fully participating in story logic flow and should be considered more as metadata...
 - **Characters** - in this tab you can create characters for your story. Characters can be used when working with Dialogs, Replicas, Game events, Predicates to build story logic flow...
@@ -56,7 +57,7 @@ Overview:
 - **Dialogs** - in this tab you can create dialogs for your story. Dialogs are represented as graphs with nodes. They can be used when working with other Dialogs, Replicas via Game events and Predicates to build story logic flow...
 - **Replicas** - in this tab you can create replicas for your story. Replicas are represented as graphs with nodes. They can be used when working with Dialogs, other Replicas via Game events and Predicates to build story logic flow...
 
-Graphs:
+## Canvas overview
 
 **Journal**, **Dialogs** and **Replicas** tabs contain Graph objects. For example, in **Journal** tab you can create quest - nodes sequence, that represents Steps and Alternatives that need to be done to solve this Quest. The same goes to **Dialogs** and **Replicas**. So in this tabs there is a canvas area to create nodes and link them with Mouse and some hotkeys. These hotkeys can be viewed and changed in Settings. And here are Canvas commands:
 
