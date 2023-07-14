@@ -20,7 +20,7 @@ Feel free to contact us:
 2) **Save** - with this command you can save project to data file. If you have not saved it before, you will be asked what file it should be saved to. In case if you have saved it before, project will be saved in its current file
 3) **Settings** - with this command you can set up localization (at the moment there are only three languages - ENG, RUS, UKR)
 
-## Tabs overview
+## Overview
 
 Basic commands for all tabs are same:
 
@@ -55,4 +55,30 @@ Overview:
 - **Journal** - in this tab you can create quests for your story. Quests are represented as graphs with nodes. They can be used when working with Dialogs, Replicas via Game events and Predicates to build story logic flow...
 - **Dialogs** - in this tab you can create dialogs for your story. Dialogs are represented as graphs with nodes. They can be used when working with other Dialogs, Replicas via Game events and Predicates to build story logic flow...
 - **Replicas** - in this tab you can create replicas for your story. Replicas are represented as graphs with nodes. They can be used when working with Dialogs, other Replicas via Game events and Predicates to build story logic flow...
+
+Graphs:
+
+**Journal**, **Dialogs** and **Replicas** tabs contain Graph objects. For example, in **Journal** tab you can create quest - nodes sequence, that represents Steps and Alternatives that need to be done to solve this Quest. The same goes to **Dialogs** and **Replicas**. So in this tabs there is a canvas area to create nodes and link them with Mouse and some hotkeys. These hotkeys can be viewed and changed in Settings. And here are Canvas commands:
+
+![Quest_CanvasCommands](https://github.com/klauth86/StorylineEditor/assets/19683396/4ec4eb3a-8888-408e-9cb0-3b7f40edf83f)
+1) Add **Step** node command - this node corresponds to steps during quest
+2) Add **Alternative** node command - this node corresponds to alternatives during quest, when one path can should be choosed and other will become irrelevant
+3) Next root node command - just scroll to next root node, that can help navigating on canvas
+4) Prev root node command - just scroll to prev root node, that can help navigating on canvas
+5) Origin - scroll to Origin (0, 0), that can help navigating on canvas
+6) Reset scale - reset scale to 1.0, that can help navigating on canvas 
+
+![Dialog_CanvasCommands](https://github.com/klauth86/StorylineEditor/assets/19683396/67a21bf3-87de-4145-9c42-9e562a726522)
+1) Add **Dialog** node command - this node corresponds to Dialog element during Dialog
+2) Add **Replica** node command - this node corresponds to Replica element during Dialog, it can differs from prev with symbolic meaning or just UI view. For example, Dialog element can be viewed thorugh Dialog UI, while Replica element - showed above character head... 
+3) Add **Random** node command - this node simply choose one of its child nodes randomly (among available nodes due to their predicates)
+4) Add **Transit** node command - this node mainly for maintaining complex connections and that is its main purpose
+5) Add **Entry** node command - this node is teleporting flow to another connected nodes block of current Graph or to another Graph nodes via linked **Exit** node
+6) Add **Exit** node command - this node receives flow after teleporting from *Entry** node
+7) Add **Delay** node command - this node simply wait for some delay and that is its main purpose
+8) Next root node command - just scroll to next root node, that can help navigating on canvas
+9) Prev root node command - just scroll to prev root node, that can help navigating on canvas
+10) Origin - scroll to Origin (0, 0), that can help navigating on canvas
+11) Reset scale - reset scale to 1.0, that can help navigating on canvas
+12) **Play** command - you can check how your Graph is played by simple Player
 
