@@ -63,10 +63,10 @@ Graphs:
 ![Quest_CanvasCommands](https://github.com/klauth86/StorylineEditor/assets/19683396/4ec4eb3a-8888-408e-9cb0-3b7f40edf83f)
 1) Add **Step** node command - this node corresponds to steps during quest
 2) Add **Alternative** node command - this node corresponds to alternatives during quest, when one path can should be choosed and other will become irrelevant
-3) Next root node command - just scroll to next root node, that can help navigating on canvas
-4) Prev root node command - just scroll to prev root node, that can help navigating on canvas
-5) Origin - scroll to Origin (0, 0), that can help navigating on canvas
-6) Reset scale - reset scale to 1.0, that can help navigating on canvas 
+3) **Next root node** command - just scroll to next root node, that can help navigating on canvas
+4) **Prev root node** command - just scroll to prev root node, that can help navigating on canvas
+5) **Origin** command - scroll to Origin (0, 0), that can help navigating on canvas
+6) **Reset scale** command - reset scale to 1.0, that can help navigating on canvas 
 
 ![Dialog_CanvasCommands](https://github.com/klauth86/StorylineEditor/assets/19683396/67a21bf3-87de-4145-9c42-9e562a726522)
 1) Add **Dialog** node command - this node corresponds to Dialog element during Dialog
@@ -76,9 +76,9 @@ Graphs:
 5) Add **Entry** node command - this node is teleporting flow to another connected nodes block of current Graph or to another Graph nodes via linked **Exit** node
 6) Add **Exit** node command - this node receives flow after teleporting from *Entry** node
 7) Add **Delay** node command - this node simply wait for some delay and that is its main purpose
-8) Next root node command - just scroll to next root node, that can help navigating on canvas
-9) Prev root node command - just scroll to prev root node, that can help navigating on canvas
-10) Origin - scroll to Origin (0, 0), that can help navigating on canvas
-11) Reset scale - reset scale to 1.0, that can help navigating on canvas
+8) **Next root node** command - just scroll to next root node, that can help navigating on canvas
+9) **Prev root node** command - just scroll to prev root node, that can help navigating on canvas
+10) **Origin** command - scroll to Origin (0, 0), that can help navigating on canvas
+11) **Reset scale** command - reset scale to 1.0, that can help navigating on canvas 
 12) **Play** command - you can check how your Graph is played by simple Player
 
