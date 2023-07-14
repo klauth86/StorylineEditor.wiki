@@ -61,6 +61,7 @@ Graphs:
 **Journal**, **Dialogs** and **Replicas** tabs contain Graph objects. For example, in **Journal** tab you can create quest - nodes sequence, that represents Steps and Alternatives that need to be done to solve this Quest. The same goes to **Dialogs** and **Replicas**. So in this tabs there is a canvas area to create nodes and link them with Mouse and some hotkeys. These hotkeys can be viewed and changed in Settings. And here are Canvas commands:
 
 * Journal tab Canvas commands:
+
 ![Quest_CanvasCommands](https://github.com/klauth86/StorylineEditor/assets/19683396/4ec4eb3a-8888-408e-9cb0-3b7f40edf83f)
 1) Add **Step** node command - this node corresponds to steps during quest
 2) Add **Alternative** node command - this node corresponds to alternatives during quest, when one path can should be choosed and other will become irrelevant
@@ -70,6 +71,7 @@ Graphs:
 6) **Reset scale** command - reset scale to 1.0, that can help navigating on canvas 
 
 * Dialogs tab Canvas commands:
+
 ![Dialog_CanvasCommands](https://github.com/klauth86/StorylineEditor/assets/19683396/67a21bf3-87de-4145-9c42-9e562a726522)
 1) Add **Dialog** node command - this node corresponds to Dialog element during Dialog
 2) Add **Replica** node command - this node corresponds to Replica element during Dialog, it can differs from prev with symbolic meaning or just UI view. For example, Dialog element can be viewed thorugh Dialog UI, while Replica element - showed above character head... 
