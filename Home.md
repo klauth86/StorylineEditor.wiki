@@ -82,3 +82,6 @@ Graphs:
 11) **Reset scale** command - reset scale to 1.0, that can help navigating on canvas 
 12) **Play** command - you can check how your Graph is played by simple Player
 
+Other Canvas commands:
+* Scale command - you can change canvas scale with Mouse wheel
+* Drag/scroll command - when Mouse is over node, this command is working as Drag command, when Mouse is over canvas it is working as Scroll command
